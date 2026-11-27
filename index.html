@@ -141,6 +141,13 @@
         document.getElementById('btnAnime').addEventListener('click', function () {
             window.location.href = "https://animeunity.cx/";
         });
+
+        // --- AVVIO AUTOMATICO (indirizzo con ?auto=serie) ---
+        if (new URLSearchParams(window.location.search).get('auto') === 'serie') {
+            document.getElementById('menu').style.display = 'none';
+            document.getElementById('loading').style.display = 'block';
+            redirect();
+        }
     </script>
 </body>
 </html>
