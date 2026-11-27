@@ -84,6 +84,7 @@
         <img src="icon.png" alt="StreamingSugo">
         <h1>StreamingSugo</h1>
         <button class="btn" id="btnSerieFilm">SERIE TV/FILM</button>
+        <button class="btn" id="btnAnime">ANIME</button>
     </div>
 
     <!-- Loader mostrato dopo il click -->
@@ -134,6 +135,11 @@
             document.getElementById('menu').style.display = 'none';
             document.getElementById('loading').style.display = 'block';
             redirect();
+        });
+
+        // --- CLICK SU ANIME ---
+        document.getElementById('btnAnime').addEventListener('click', function () {
+            window.location.href = "https://example.com";
         });
     </script>
 </body>
