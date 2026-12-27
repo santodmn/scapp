@@ -153,44 +153,48 @@
         .wx-fc b { font-size: 1.15rem; }
 
         /* Contatore click */
-        .ck-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 8px; }
-        .ck-total { font-size: 3rem; font-weight: 800; line-height: 1; color: #ffffff; text-shadow: 0 0 14px rgba(0,255,255,0.55); }
+        .ck-status { font-size: 0.7rem; font-weight: 700; color: #ff8aa8; margin-bottom: 8px; }
+        .ck-sec + .ck-sec { margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.12); }
+        .ck-sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+        .ck-sec-title { font-size: 0.72rem; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; color: #7ff4ff; }
+        .ck-sec.hist .ck-sec-title { color: #ff9bd8; }
+        .ck-total { font-size: 2.6rem; font-weight: 800; line-height: 1; color: #ffffff; text-shadow: 0 0 14px rgba(0,255,255,0.55); }
+        .ck-sec.hist .ck-total { font-size: 1.9rem; text-shadow: 0 0 14px rgba(255,79,176,0.5); }
         .ck-total.bump { animation: bump 0.25s ease; }
         @keyframes bump { 50% { transform: scale(1.12); } }
-        .ck-delta { font-size: 0.8rem; font-weight: 700; color: #7dffb0; }
-        .ck-delta.down { color: #ff8aa8; }
         .ck-rows { margin-top: 10px; display: flex; flex-direction: column; gap: 6px; }
-        .ck-subtitle { margin-top: 12px; font-size: 0.68rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #ff9bd8; }
         .ck-row { display: grid; grid-template-columns: 92px 1fr 28px; align-items: center; gap: 8px; font-size: 0.78rem; }
         .ck-row b { text-align: right; }
         .ck-track { height: 8px; border-radius: 6px; background: rgba(255,255,255,0.12); overflow: hidden; }
         .ck-fill { height: 100%; border-radius: 6px; background: linear-gradient(90deg, #00f0ff, #ff4fb0); transition: width 0.35s; }
-        .ck-week { display: flex; align-items: flex-end; gap: 6px; height: 46px; margin-top: 12px; }
-        .ck-week div { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; gap: 3px; font-size: 0.6rem; color: rgba(255,255,255,.7); }
-        .ck-week i { display: block; width: 100%; border-radius: 4px 4px 2px 2px; background: rgba(0,240,255,0.45); min-height: 3px; }
-        .ck-week .now i { background: linear-gradient(180deg, #ff4fb0, #00f0ff); }
-        .ck-foot { margin-top: 8px; font-size: 0.68rem; color: rgba(255,255,255,.6); }
+        .ck-sec.hist .ck-fill { background: linear-gradient(90deg, #ff4fb0, #bc13fe); }
+        .ck-foot { margin-top: 12px; font-size: 0.68rem; color: rgba(255,255,255,.6); }
 
         /* Player */
-        .mp { display: flex; gap: 14px; align-items: center; flex: 1; }
-        .mp-cover { width: 72px; height: 72px; border-radius: 14px; flex: none;
+        .mp { display: flex; gap: 10px; align-items: center; }
+        .mp-cover { width: 44px; height: 44px; border-radius: 10px; flex: none;
             background: radial-gradient(circle at 30% 25%, #ffffff 0 6%, transparent 7%), linear-gradient(135deg, #00f0ff, #bc13fe 60%, #ff4fb0);
-            box-shadow: 0 0 16px rgba(188,19,254,0.5); }
+            box-shadow: 0 0 12px rgba(188,19,254,0.5); }
         .mp-info { flex: 1; min-width: 0; }
-        .mp-title { font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-        .mp-artist { font-size: 0.8rem; margin-bottom: 8px; }
-        .mp-prog { height: 5px; border-radius: 4px; background: rgba(255,255,255,0.18); overflow: hidden; }
+        .mp-title { font-weight: 800; font-size: 0.9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .mp-artist { font-size: 0.72rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .mp-prog { height: 4px; border-radius: 4px; background: rgba(255,255,255,0.18); overflow: hidden; margin-top: 10px; }
         .mp-prog div { height: 100%; width: 0; background: linear-gradient(90deg, #00f0ff, #ff4fb0); transition: width 1s linear; }
-        .mp-time { display: flex; justify-content: space-between; font-size: 0.65rem; margin-top: 4px; color: rgba(255,255,255,.65); }
-        .mp-ctl { display: flex; justify-content: center; align-items: center; gap: 18px; margin-top: 10px; }
-        .mp-ctl span { font-size: 1.1rem; padding: 4px 8px; }
-        .mp-play { width: 42px; height: 42px; border-radius: 50%; border: 2px solid #00ffff; color: #00ffff;
-            display: flex; align-items: center; justify-content: center; font-size: 0.95rem;
-            box-shadow: 0 0 12px rgba(0,255,255,0.5); }
+        .mp-time { display: flex; justify-content: space-between; font-size: 0.62rem; margin-top: 3px; color: rgba(255,255,255,.65); }
+        .mp-vol { display: block; width: 100%; height: 16px; margin: 6px 0 0; accent-color: #00ffff; }
+        .mp-ctl { display: flex; align-items: center; gap: 4px; flex: none; }
+        .mp-ctl span { font-size: 1rem; padding: 4px 6px; }
+        .mp-play { width: 34px; height: 34px; border-radius: 50%; border: 2px solid #00ffff; color: #00ffff;
+            display: flex; align-items: center; justify-content: center; font-size: 0.8rem;
+            box-shadow: 0 0 10px rgba(0,255,255,0.5); }
 
         /* Link veloci */
-        .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px 8px; }
-        @media (min-width: 760px) { .tiles { grid-template-columns: repeat(8, 1fr); } }
+       .tiles {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 20px;
+}
         .tile { display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 0.7rem; }
         .tile i { font-style: normal; width: 52px; height: 52px; border-radius: 15px; display: flex; align-items: center; justify-content: center;
             font-weight: 800; font-size: 1.05rem; color: #fff; text-shadow: 0 1px 4px rgba(0,0,0,.35);
@@ -203,12 +207,49 @@
         .cal i.h { color: #7ff4ff; font-weight: 700; font-size: 0.68rem; }
         .cal i.today { background: linear-gradient(135deg, #00f0ff, #ff4fb0); color: #120626; font-weight: 800; box-shadow: 0 0 12px rgba(255,79,176,0.6); }
 
-        /* Note */
-        .todo { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 9px; }
-        .todo li { display: flex; align-items: center; gap: 10px; font-size: 0.92rem; }
-        .todo li::before { content: ""; width: 18px; height: 18px; border-radius: 6px; border: 2px solid #00ffff; flex: none; box-sizing: border-box; }
-        .todo li.done { text-decoration: line-through; color: rgba(255,255,255,0.5); }
-        .todo li.done::before { background: #00ffff; box-shadow: inset 0 0 0 3px #120626; }
+        /* Contenitore che impila più card nella stessa cella della griglia */
+        .stack { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+        .stack > .card { flex: none; }
+        .stack > .grow { flex: 1; }
+        @media (min-width: 760px) { .stack { gap: 14px; } }
+
+        /* Pallino di stato dei link (verde = raggiungibile, rosso = no, grigio = in controllo) */
+        .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-left: 10px; vertical-align: middle;
+            background: #8a7fa8; box-shadow: 0 0 6px rgba(138,127,168,0.6); }
+        .dot.ok { background: #39ff88; box-shadow: 0 0 8px #39ff88; }
+        .dot.bad { background: #ff4d6d; box-shadow: 0 0 8px #ff4d6d; }
+
+        /* Campi di testo e pulsanti dei widget Note e Suggerisci */
+        .card input[type="text"], .card select { -webkit-user-select: text; user-select: text; }
+        .fld { width: 100%; box-sizing: border-box; min-width: 0; background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(0,255,255,0.35); border-radius: 10px; color: #ffffff; padding: 9px 11px;
+            font-size: 16px; font-family: inherit; color-scheme: dark; }
+        .fld::placeholder { color: rgba(255,255,255,0.5); }
+        .fld:focus { outline: 2px solid #00ffff; outline-offset: 1px; }
+        .mini-btn { flex: none; background: rgba(18,7,42,0.55); color: #00ffff; border: 2px solid #00ffff; border-radius: 10px;
+            padding: 8px 14px; font-size: 0.95rem; font-weight: 700; font-family: inherit; cursor: pointer;
+            box-shadow: 0 0 10px rgba(0,255,255,0.35); }
+        .mini-btn:disabled { opacity: 0.5; cursor: default; }
+        .frm { display: flex; flex-direction: column; gap: 8px; }
+        .frm-row { display: flex; gap: 8px; }
+        .msg { margin-top: 8px; font-size: 0.75rem; min-height: 1em; }
+
+        /* Note e suggerimenti: elenco con quadratino */
+        .todo { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 9px; }
+        .todo li { display: flex; align-items: center; gap: 8px; font-size: 0.92rem; }
+        .todo label { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 0; cursor: pointer; }
+        .todo.ro label { cursor: default; }
+        .todo input[type="checkbox"] { -webkit-appearance: none; appearance: none; width: 18px; height: 18px; margin: 0; flex: none;
+            border-radius: 6px; border: 2px solid #00ffff; box-sizing: border-box; background: transparent; cursor: pointer; }
+        .todo input[type="checkbox"]:checked { background: #00ffff; box-shadow: inset 0 0 0 3px #120626; }
+        .todo input[type="checkbox"]:disabled { cursor: default; opacity: 0.85; }
+        .todo .txt { min-width: 0; overflow-wrap: anywhere; }
+        .todo li.done .txt { text-decoration: line-through; color: rgba(255,255,255,0.5); }
+        .todo .tag { flex: none; font-size: 0.6rem; font-weight: 800; letter-spacing: 1px; padding: 2px 6px; border-radius: 6px;
+            background: rgba(0,240,255,0.2); color: #7ff4ff; }
+        .todo .tag.widget { background: rgba(255,79,176,0.25); color: #ffd2f2; }
+        .note-del { flex: none; background: none; border: 0; color: rgba(255,255,255,0.6); font-size: 1rem; padding: 2px 6px; cursor: pointer; }
+        .scroll { max-height: 220px; overflow-y: auto; }
 
         /* Statistiche e citazione */
         .stat-n { font-size: 2.2rem; font-weight: 800; line-height: 1; color: #ffd2f2; text-shadow: 0 0 14px rgba(255,79,176,0.6); margin-top: 2px; }
@@ -238,8 +279,8 @@
     <div id="menu">
         <img src="icon.png" alt="StreamingSugo">
         <h1>StreamingSugo</h1>
-        <button class="btn" id="btnSerieFilm">SERIE TV/FILM</button>
-        <button class="btn" id="btnAnime">ANIME</button>
+        <button class="btn" id="btnSerieFilm">SERIE TV/FILM<span class="dot" id="dotSerie" role="img" title="Controllo in corso…" aria-label="Controllo in corso…"></span></button>
+        <button class="btn" id="btnAnime">ANIME<span class="dot" id="dotAnime" role="img" title="Controllo in corso…" aria-label="Controllo in corso…"></span></button>
 
         <!-- Widget decorativi -->
         <div class="dash">
@@ -263,76 +304,115 @@
             </div>
 
             <div class="card s2 static">
-                <div class="lbl">Click di oggi</div>
-                <div class="ck-head">
-                    <div class="ck-total" id="ckTotal">0</div>
-                    <div class="ck-delta" id="ckDelta">Totale storico: 0</div>
+                <div class="lbl">Click</div>
+                <div class="ck-status" id="ckStatus" hidden>Dati locali: backend non raggiungibile</div>
+                <div class="ck-sec">
+                    <div class="ck-sec-head"><span class="ck-sec-title">Oggi</span><span class="ck-total" id="ckTotal">0</span></div>
+                    <div class="ck-rows" id="ckRows"></div>
                 </div>
-                <div class="ck-rows" id="ckRows"></div>
-                <div class="ck-subtitle">Totale storico per categoria</div>
-                <div class="ck-rows" id="ckHistoryRows"></div>
-                <div class="ck-week" id="ckWeek"></div>
-                <div class="ck-foot">Click giornalieri · totale storico permanente · fuso orario Europe/Rome</div>
+                <div class="ck-sec hist">
+                    <div class="ck-sec-head"><span class="ck-sec-title">Totale storico</span><span class="ck-total" id="ckHistTotal">0</span></div>
+                    <div class="ck-rows" id="ckHistoryRows"></div>
+                </div>
+                <div class="ck-foot">Il conteggio di oggi riparte da zero a mezzanotte · fuso orario Europe/Rome</div>
             </div>
 
-            <div class="card s2" data-w="musica">
-                <div class="lbl">In riproduzione</div>
-                <div class="mp">
-                    <div class="mp-cover"></div>
-                    <div class="mp-info">
-                        <div class="mp-title" id="mpTitle">Neon Nights</div>
-                        <div class="mp-artist muted" id="mpArtist">Sugo Beats</div>
-                        <div class="mp-prog"><div id="mpBar"></div></div>
-                        <div class="mp-time"><span id="mpCur">0:00</span><span id="mpLen">--:--</span></div>
+            <div class="stack s2">
+                <div class="card" data-w="musica">
+                    <div class="lbl">In riproduzione</div>
+                    <div class="mp">
+                        <div class="mp-cover"></div>
+                        <div class="mp-info">
+                            <div class="mp-title" id="mpTitle">Neon Nights</div>
+                            <div class="mp-artist muted" id="mpArtist">Sugo Beats</div>
+                        </div>
+                        <div class="mp-ctl">
+                            <span id="mpPrev">⏮</span>
+                            <div class="mp-play" id="mpPlay">▶</div>
+                            <span id="mpNext">⏭</span>
+                        </div>
                     </div>
+                    <div class="mp-prog"><div id="mpBar"></div></div>
+                    <div class="mp-time"><span id="mpCur">0:00</span><span id="mpLen">--:--</span></div>
+                    <input class="mp-vol" id="mpVolume" aria-label="Volume" type="range" min="0" max="1" step="0.05" value="0.35">
                 </div>
-                <div style="margin-top:8px"><input id="mpVolume" aria-label="Volume" type="range" min="0" max="1" step="0.05" value="0.35" style="width:100%;accent-color:#00ffff"></div>
-                <div class="mp-ctl">
-                    <span id="mpPrev">⏮</span>
-                    <div class="mp-play" id="mpPlay">▶</div>
-                    <span id="mpNext">⏭</span>
+
+                <div class="card static grow">
+                    <div class="lbl">Suggerisci</div>
+                    <form class="frm" id="sugForm" autocomplete="off">
+                        <select class="fld" id="sugType" aria-label="Tipo di suggerimento">
+                            <option value="link">Aggiungi un link</option>
+                            <option value="widget">Modifica un widget</option>
+                        </select>
+                        <div class="frm-row">
+                            <input class="fld" id="sugInput" type="text" maxlength="140" placeholder="Scrivi il tuo suggerimento…" aria-label="Suggerimento">
+                            <button class="mini-btn" id="sugBtn" type="submit">Invia</button>
+                        </div>
+                    </form>
+                    <div class="msg muted" id="sugMsg" role="status"></div>
+                    <div class="scroll">
+                        <ul class="todo ro" id="sugList"></ul>
+                    </div>
+                    <div class="msg muted" id="sugEmpty" hidden>Ancora nessun suggerimento.</div>
                 </div>
             </div>
 
-            <div class="card s4" data-w="social">
-                <div class="lbl">Link veloci</div>
-                <div class="tiles">
-                    <div class="tile"><i style="background:linear-gradient(135deg,#ff3b5c,#ff7a3d)">YT</i>YouTube</div>
-                    <div class="tile"><i style="background:linear-gradient(135deg,#ff4fb0,#a24fff)">IG</i>Instagram</div>
-                    <div class="tile"><i style="background:linear-gradient(135deg,#00f0ff,#ff4fb0)">TT</i>TikTok</div>
-                    <div class="tile"><i style="background:linear-gradient(135deg,#27d977,#0fa86b)">WA</i>WhatsApp</div>
-                    <div class="tile"><i style="background:linear-gradient(135deg,#7289ff,#4f5fe0)">DC</i>Discord</div>
-                    <div class="tile"><i style="background:linear-gradient(135deg,#a970ff,#6a3fd6)">TW</i>Twitch</div>
-                    <div class="tile"><i style="background:linear-gradient(135deg,#1ed760,#0f9d4a)">SP</i>Spotify</div>
-                    <div class="tile"><i style="background:linear-gradient(135deg,#ffcf4a,#ff7a3d)">MP</i>Maps</div>
-                </div>
-            </div>
+
+<div class="card s4" data-w="social">
+    <div class="lbl">Link veloci</div>
+    <div class="tiles">
+        <div class="tile">
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+                <i style="background:linear-gradient(135deg,#ff3b5c,#ff7a3d)">YT</i>
+            </a>
+            YouTube
+        </div>
+
+        <div class="tile">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+                <i style="background:linear-gradient(135deg,#ff4fb0,#a24fff)">IG</i>
+            </a>
+            Instagram
+        </div>
+
+        <div class="tile">
+            <a href="https://www.twitch.tv/" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+                <i style="background:linear-gradient(135deg,#a970ff,#6a3fd6)">TW</i>
+            </a>
+            Twitch
+        </div>
+
+        <div class="tile">
+            <a href="https://emysboutique.netlify.app" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+                <i style="background:linear-gradient(135deg,#ffcf4a,#ff7a3d)">EB</i>
+            </a>
+            EMY'S BOUTIQUE
+        </div>
+    </div>
+</div>
 
             <div class="card s2" data-w="altro">
                 <div class="cal-title" id="calTitle"></div>
                 <div class="cal" id="calGrid"></div>
             </div>
 
-            <div class="card s2" data-w="note">
-                <div class="lbl">Da fare</div>
-                <ul class="todo" id="todo">
-                    <li>Guardare l'episodio nuovo</li>
-                    <li class="done">Aggiornare i link preferiti</li>
-                    <li>Rispondere a Marco</li>
-                    <li>Playlist per il weekend</li>
-                </ul>
+            <div class="card s2 static">
+                <div class="lbl">Le mie note</div>
+                <form class="frm-row" id="noteForm" autocomplete="off">
+                    <input class="fld" id="noteInput" type="text" maxlength="120" placeholder="Scrivi una nota…" aria-label="Nuova nota">
+                    <button class="mini-btn" type="submit" aria-label="Aggiungi nota">+</button>
+                </form>
+                <div class="msg muted" id="noteMsg" role="status"></div>
+                <div class="scroll">
+                    <ul class="todo" id="todo"></ul>
+                </div>
+                <div class="msg muted" id="noteEmpty">Nessuna nota. Le note restano solo su questo dispositivo.</div>
             </div>
 
-            <div class="card" data-w="altro">
-                <div class="lbl">Link salvati</div>
-                <div class="stat-n">128</div>
-                <div class="stat-s muted">+6 questa settimana</div>
-            </div>
-
-            <div class="card" data-w="altro">
+            <div class="card s2" data-w="altro">
                 <div class="lbl">Giorni di fila</div>
-                <div class="stat-n">12</div>
-                <div class="stat-s muted">record personale</div>
+                <div class="stat-n" id="streakN">–</div>
+                <div class="stat-s muted" id="streakS">Caricamento…</div>
             </div>
 
             <div class="card s2" data-w="altro" id="quoteCard">
@@ -351,6 +431,13 @@
         const TELEGRAPH_PAGE_PATH = "Link-Aggiornato-StreamingCommunity-09-29";
         // Configura questo URL dopo aver pubblicato il Worker indicato nel file click-worker.js
         const CLICK_API_URL = "https://streamingsugo-clicks.rosario-miranda90.workers.dev";
+
+        // --- SERVICE WORKER (PWA) ---
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('sw.js').catch(() => {});
+            });
+        }
 
         // --- LOGICA DI REINDIRIZZAMENTO (invariata) ---
         async function redirect() {
@@ -507,15 +594,80 @@
             audio.addEventListener('pause', () => { playing = false; paintAudio(); });
             audio.addEventListener('play', () => { playing = true; paintAudio(); });
 
-            // Note
-            $('#todo').addEventListener('click', (e) => {
-                const li = e.target.closest('li');
-                if (li) li.classList.toggle('done');
+            // Note personali: restano solo nel browser di chi le scrive
+            const NOTES_KEY = 'ss_notes';
+            const NOTES_MAX = 30;
+            let notes = [];
+            try {
+                const raw = JSON.parse(localStorage.getItem(NOTES_KEY));
+                if (Array.isArray(raw)) {
+                    notes = raw
+                        .filter(n => n && typeof n.id === 'string' && typeof n.t === 'string')
+                        .slice(0, NOTES_MAX)
+                        .map(n => ({ id: n.id, t: n.t.slice(0, 120), done: n.done === true }));
+                }
+            } catch (e) { notes = []; }
+            function saveNotes() { try { localStorage.setItem(NOTES_KEY, JSON.stringify(notes)); } catch (e) {} }
+            function renderNotes() {
+                const list = $('#todo');
+                list.textContent = '';
+                notes.forEach(n => {
+                    const li = document.createElement('li');
+                    if (n.done) li.className = 'done';
+                    const label = document.createElement('label');
+                    const box = document.createElement('input');
+                    box.type = 'checkbox';
+                    box.checked = n.done;
+                    box.dataset.act = 'toggle';
+                    box.dataset.id = n.id;
+                    const txt = document.createElement('span');
+                    txt.className = 'txt';
+                    txt.textContent = n.t;
+                    label.append(box, txt);
+                    const del = document.createElement('button');
+                    del.type = 'button';
+                    del.className = 'note-del';
+                    del.dataset.act = 'del';
+                    del.dataset.id = n.id;
+                    del.setAttribute('aria-label', 'Elimina nota');
+                    del.textContent = '✕';
+                    li.append(label, del);
+                    list.append(li);
+                });
+                $('#noteEmpty').hidden = notes.length > 0;
+            }
+            $('#noteForm').addEventListener('submit', (e) => {
+                e.preventDefault();
+                const input = $('#noteInput');
+                const t = input.value.replace(/\s+/g, ' ').trim();
+                if (!t) return;
+                if (notes.length >= NOTES_MAX) {
+                    $('#noteMsg').textContent = 'Hai raggiunto il massimo di ' + NOTES_MAX + ' note: eliminane qualcuna.';
+                    return;
+                }
+                notes.unshift({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), t: t, done: false });
+                input.value = '';
+                $('#noteMsg').textContent = '';
+                saveNotes();
+                renderNotes();
+                recordClick('note');
             });
+            $('#todo').addEventListener('click', (e) => {
+                const el = e.target.closest('[data-act]');
+                if (!el) return;
+                const note = notes.find(n => n.id === el.dataset.id);
+                if (!note) return;
+                if (el.dataset.act === 'del') notes = notes.filter(n => n !== note);
+                else note.done = el.checked;
+                $('#noteMsg').textContent = '';
+                saveNotes();
+                renderNotes();
+            });
+            renderNotes();
 
             // Citazione
             const quotes = [
-                ['Il sugo non dorme mai.', 'Sughinho'],
+                ['Il sugo non dorme mai.', 'Sugo'],
                 ['Un sugo al giorno toglie l asbregazione di torno.', 'Santo'],
                 ['Prima si suga, poi si succhia.', 'Sugo'],
                 ['Meno sughi scotti, più sughi pronti.', 'Sughetto']
@@ -525,7 +677,7 @@
             $('#quoteCard').addEventListener('click', () => { qi = (qi + 1) % quotes.length; paintQuote(); });
             paintQuote();
 
-            // Statistiche click: totale storico + contatore giornaliero condiviso
+            // --- Statistiche click: totale storico + contatore giornaliero condiviso ---
             const CATS = [['serie','Serie TV/Film'],['anime','Anime'],['musica','Musica'],['social','Social'],['note','Note'],['altro','Altro']];
             const MAP = {btnSerieFilm:'serie',btnAnime:'anime'};
             const localKey = 'ss_local_clicks';
@@ -533,6 +685,19 @@
             let historicalCounts = emptyCounts();
             let todayCounts = emptyCounts();
             let displayedDate = null;
+
+            // Giorni di fila (serie condivisa): la mostra la risposta di /api/visit, oppure /api/stats se la prima manca
+            let streakShown = false;
+            function renderStreak(s) {
+                const n = Number(s?.count) || 0;
+                const rec = Number(s?.record) || 0;
+                $('#streakN').textContent = n + (n === 1 ? ' giorno' : ' giorni');
+                $('#streakS').textContent = 'Record: ' + Math.max(rec, n) + ' · si azzera se un giorno nessuno apre il sito';
+            }
+            function streakUnavailable() {
+                $('#streakN').textContent = '–';
+                $('#streakS').textContent = 'Non disponibile';
+            }
 
             function romeDateKey() {
                 const parts = new Intl.DateTimeFormat('en-CA', {
@@ -554,13 +719,10 @@
             }
             function renderClicks(shared = true) {
                 $('#ckTotal').textContent = totalOf(todayCounts);
-                $('#ckDelta').textContent = 'Totale storico: ' + totalOf(historicalCounts);
+                $('#ckHistTotal').textContent = totalOf(historicalCounts);
                 renderCategoryRows('ckRows', todayCounts, '');
                 renderCategoryRows('ckHistoryRows', historicalCounts, 'hist_');
-                $('#ckWeek').innerHTML = '';
-                $('#ckDelta').classList.toggle('down', !shared);
-                if (!shared) $('#ckDelta').title = 'Dati locali: backend non raggiungibile';
-                else $('#ckDelta').removeAttribute('title');
+                $('#ckStatus').hidden = shared;
             }
             $('#ckRows').innerHTML = CATS.map(([k,l]) => `<div class="ck-row"><span>${l}</span><div class="ck-track"><div class="ck-fill" id="ckf_${k}"></div></div><b id="ckn_${k}">0</b></div>`).join('');
             $('#ckHistoryRows').innerHTML = CATS.map(([k,l]) => `<div class="ck-row"><span>${l}</span><div class="ck-track"><div class="ck-fill" id="hist_ckf_${k}"></div></div><b id="hist_ckn_${k}">0</b></div>`).join('');
@@ -571,6 +733,7 @@
                 try { todayCounts = {...emptyCounts(), ...(JSON.parse(localStorage.getItem(dayKey)) || {})}; } catch(e) { todayCounts = emptyCounts(); }
                 displayedDate = romeDateKey();
                 renderClicks(false);
+                if (!streakShown) streakUnavailable();
             }
             async function loadClicks() {
                 if (CLICK_API_URL.startsWith('https://')) {
@@ -582,6 +745,7 @@
                             todayCounts = {...emptyCounts(), ...(data.today || {})};
                             displayedDate = data.date || romeDateKey();
                             renderClicks(true);
+                            if (!streakShown) { if (data.streak) renderStreak(data.streak); else streakUnavailable(); }
                             return;
                         }
                     } catch(e) {}
@@ -620,9 +784,166 @@
                 const currentDate = romeDateKey();
                 if (displayedDate && currentDate !== displayedDate) {
                     displayedDate = currentDate;
+                    streakShown = false;
                     loadClicks();
                 }
             }, 15000);
+
+            // Registra l'apertura del sito per i giorni di fila (richiesta semplice, che resta valida anche se si cambia pagina)
+            async function registerVisit() {
+                if (!CLICK_API_URL.startsWith('https://')) return;
+                try {
+                    const r = await fetch(CLICK_API_URL + '/api/visit', { method: 'POST', keepalive: true });
+                    if (r.ok) {
+                        const data = await r.json();
+                        if (data.streak) { renderStreak(data.streak); streakShown = true; }
+                    }
+                } catch(e) {}
+            }
+            registerVisit();
+
+            // --- Suggerimenti: lista condivisa, spuntabile solo da chi ha la chiave admin ---
+            const SUG_LABELS = { link: 'LINK', widget: 'WIDGET' };
+            const ADMIN_STORE = 'ss_admin_key';
+            let adminKey = '';
+            try {
+                const params = new URLSearchParams(window.location.search);
+                const fromUrl = params.get('admin');
+                if (fromUrl) {
+                    adminKey = fromUrl;
+                    try { localStorage.setItem(ADMIN_STORE, fromUrl); } catch(e) {}
+                    params.delete('admin');
+                    const rest = params.toString();
+                    history.replaceState(null, '', window.location.pathname + (rest ? '?' + rest : '') + window.location.hash);
+                } else {
+                    adminKey = localStorage.getItem(ADMIN_STORE) || '';
+                }
+            } catch(e) {}
+            let suggestions = [];
+            function setSugMsg(text) { $('#sugMsg').textContent = text || ''; }
+            function renderSuggestions() {
+                const list = $('#sugList');
+                list.textContent = '';
+                list.classList.toggle('ro', !adminKey);
+                suggestions.forEach(s => {
+                    const li = document.createElement('li');
+                    if (s.done) li.className = 'done';
+                    const label = document.createElement('label');
+                    const box = document.createElement('input');
+                    box.type = 'checkbox';
+                    box.checked = s.done === true;
+                    box.disabled = !adminKey;
+                    box.dataset.id = String(s.id);
+                    const tag = document.createElement('span');
+                    const type = SUG_LABELS[s.type] ? s.type : 'link';
+                    tag.className = 'tag ' + type;
+                    tag.textContent = SUG_LABELS[type];
+                    const txt = document.createElement('span');
+                    txt.className = 'txt';
+                    txt.textContent = String(s.text);
+                    label.append(box, tag, txt);
+                    li.append(label);
+                    list.append(li);
+                });
+                $('#sugEmpty').hidden = suggestions.length > 0;
+            }
+            async function loadSuggestions() {
+                if (!CLICK_API_URL.startsWith('https://')) { setSugMsg('Suggerimenti non disponibili.'); return; }
+                try {
+                    const r = await fetch(CLICK_API_URL + '/api/suggestions', { cache: 'no-store' });
+                    if (!r.ok) throw new Error('suggerimenti');
+                    const data = await r.json();
+                    suggestions = Array.isArray(data.suggestions) ? data.suggestions : [];
+                    renderSuggestions();
+                } catch(e) { setSugMsg('Impossibile caricare i suggerimenti.'); }
+            }
+            $('#sugForm').addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const input = $('#sugInput');
+                const btn = $('#sugBtn');
+                const text = input.value.replace(/\s+/g, ' ').trim();
+                if (!text) return;
+                if (!CLICK_API_URL.startsWith('https://')) { setSugMsg('Suggerimenti non disponibili.'); return; }
+                btn.disabled = true;
+                setSugMsg('Invio…');
+                try {
+                    const r = await fetch(CLICK_API_URL + '/api/suggestions', {
+                        method: 'POST', headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ text: text, type: $('#sugType').value })
+                    });
+                    const data = await r.json().catch(() => ({}));
+                    if (r.ok) {
+                        if (Array.isArray(data.suggestions)) suggestions = data.suggestions;
+                        input.value = '';
+                        renderSuggestions();
+                        setSugMsg('Grazie, suggerimento inviato!');
+                    } else if (r.status === 409) {
+                        setSugMsg('Lista piena: aspetta che vengano spuntati alcuni suggerimenti.');
+                    } else {
+                        setSugMsg('Invio non riuscito, riprova.');
+                    }
+                } catch(err) { setSugMsg('Invio non riuscito, riprova.'); }
+                btn.disabled = false;
+            });
+            $('#sugList').addEventListener('change', async (e) => {
+                const box = e.target.closest('input[type="checkbox"]');
+                if (!box || !adminKey) return;
+                const done = box.checked;
+                try {
+                    const r = await fetch(CLICK_API_URL + '/api/suggestions/toggle', {
+                        method: 'POST', headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ id: box.dataset.id, done: done, key: adminKey })
+                    });
+                    if (r.status === 403) {
+                        adminKey = '';
+                        try { localStorage.removeItem(ADMIN_STORE); } catch(e2) {}
+                        setSugMsg('Chiave admin non valida: riapri il sito con ?admin=LATUACHIAVE.');
+                        renderSuggestions();
+                        return;
+                    }
+                    if (!r.ok) throw new Error('toggle');
+                    const data = await r.json();
+                    if (Array.isArray(data.suggestions)) suggestions = data.suggestions;
+                    setSugMsg('');
+                    renderSuggestions();
+                } catch(err) {
+                    box.checked = !done;
+                    setSugMsg('Operazione non riuscita, riprova.');
+                }
+            });
+            loadSuggestions();
+
+            // --- Pallini dei link: verde se il sito risponde, rosso se no (controllo fatto dal Worker) ---
+            function setDot(id, state, label) {
+                const el = $('#' + id);
+                if (!el) return;
+                el.className = 'dot' + (state ? ' ' + state : '');
+                el.title = label;
+                el.setAttribute('aria-label', label);
+            }
+            function applyLinkResult(id, result) {
+                if (result && typeof result.ok === 'boolean') {
+                    setDot(id, result.ok ? 'ok' : 'bad', result.ok ? 'Link raggiungibile' : 'Link non raggiungibile');
+                } else {
+                    setDot(id, '', 'Controllo non disponibile');
+                }
+            }
+            async function checkLinks() {
+                if (!CLICK_API_URL.startsWith('https://')) return;
+                try {
+                    const r = await fetch(CLICK_API_URL + '/api/linkcheck', { cache: 'no-store' });
+                    if (!r.ok) throw new Error('linkcheck');
+                    const data = await r.json();
+                    applyLinkResult('dotSerie', data.serie);
+                    applyLinkResult('dotAnime', data.anime);
+                } catch(e) {
+                    applyLinkResult('dotSerie', null);
+                    applyLinkResult('dotAnime', null);
+                }
+            }
+            checkLinks();
+            setInterval(checkLinks, 10 * 60 * 1000);
+
             document.addEventListener('click', e => {
                 const el = e.target.closest('[data-w],#btnSerieFilm,#btnAnime');
                 if (!el) return;
