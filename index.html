@@ -525,7 +525,7 @@
             $('#quoteCard').addEventListener('click', () => { qi = (qi + 1) % quotes.length; paintQuote(); });
             paintQuote();
 
-            // --- Statistiche click: totale storico + contatore giornaliero condiviso ---
+            // Statistiche click: totale storico + contatore giornaliero condiviso
             const CATS = [['serie','Serie TV/Film'],['anime','Anime'],['musica','Musica'],['social','Social'],['note','Note'],['altro','Altro']];
             const MAP = {btnSerieFilm:'serie',btnAnime:'anime'};
             const localKey = 'ss_local_clicks';
